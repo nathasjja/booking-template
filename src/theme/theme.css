@@ -1,0 +1,71 @@
+/*
+ * Kriya Booking design tokens (source of truth: the "Kriya Booking" design
+ * system). To white-label for another spa, change only this file, the logo in
+ * Logo.jsx and the details in src/data/spa.js. Keep the token names, and recheck
+ * contrast for every pair listed in the design system.
+ */
+:root {
+  /* colour */
+  --cream: #f7f3ec;
+  --surface: #ffffff;
+  --surface-sunk: #efeae1;
+  --ink: #23332b;
+  --stone: #5f635c;
+  --line: #e4ded3;
+  --line-strong: #81847c;
+  --sage-deep: #3f6654;
+  --sage-press: #335545;
+  --on-primary: #ffffff;
+  --sage-tint: #dce7de;
+  --blush-tint: #f3ded7;
+  --gold: #7a5c18;
+  --gold-tint: #f2e6c9;
+  --danger: #a63d2e;
+  --danger-tint: #f6e1dc;
+
+  /* type */
+  --font-serif: Lora, 'Iowan Old Style', Georgia, serif;
+  --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* depth */
+  --shadow-1: 0 1px 2px rgba(35, 51, 43, 0.06), 0 2px 8px rgba(35, 51, 43, 0.05);
+  --shadow-2: 0 4px 12px rgba(35, 51, 43, 0.08), 0 12px 32px rgba(35, 51, 43, 0.08);
+  --shadow-focus: 0 0 0 3px rgba(63, 102, 84, 0.4);
+
+  /* motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-enter: 250ms;
+  --dur-exit: 150ms;
+  --dur-press: 100ms;
+
+  /* layout */
+  --max: 1200px;
+  --tabbar-h: 64px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+
+  color-scheme: light;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-enter: 0ms;
+    --dur-exit: 0ms;
+    --dur-press: 0ms;
+  }
+}
